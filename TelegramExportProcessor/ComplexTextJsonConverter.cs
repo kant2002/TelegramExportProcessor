@@ -18,12 +18,12 @@ internal class ComplexTextJsonConverter : JsonConverter<ComplexText>
 
     public override void Write(
         Utf8JsonWriter writer,
-        ComplexText dateTimeValue,
+        ComplexText value,
         JsonSerializerOptions options)
     {
         throw new NotImplementedException();
 
-        // writer.WriteStringValue(dateTimeValue.ToString(
+        // writer.WriteStringValue(value.ToString(
         //        "MM/dd/yyyy", CultureInfo.InvariantCulture));
     }
 }
